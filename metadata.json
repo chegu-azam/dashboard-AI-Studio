@@ -1,0 +1,6 @@
+{
+  "name": "Akademia Pulse",
+  "description": "Education portal and student analytics workspace with role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
